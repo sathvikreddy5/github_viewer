@@ -8,6 +8,7 @@ searchBtn.addEventListener("click", async () => {
   if (username.trim() === "") {
     profile.innerHTML = "<p>Please enter a username</p>";
   }
+  
   profile.innerHTML = "<p>Loading...!</p>";
 
   try {
@@ -59,4 +60,5 @@ searchBtn.addEventListener("click", async () => {
   } catch (error) {
     profile.innerHTML = `<p>${error.message}</p>`;
   }
+  
 });
