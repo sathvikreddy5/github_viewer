@@ -60,5 +60,4 @@ searchBtn.addEventListener("click", async () => {
   } catch (error) {
     profile.innerHTML = `<p>${error.message}</p>`;
   }
-  
 });
