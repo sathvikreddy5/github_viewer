@@ -103,14 +103,12 @@ h1 {
 }
 
 /* Profile Text */
-
 #profile p {
   text-align: center;
   margin: 8px 0;
   color: #8b949e;
   line-height: 1.5;
 }
-
 /* Repository Cards */
 
 .repo {
